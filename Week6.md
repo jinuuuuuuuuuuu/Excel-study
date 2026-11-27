@@ -40,63 +40,63 @@
 
 ## 07-1. 엑셀 기초 계산 함수와 통계 함수 사용하기
 > **SUM, AVERAGE, COUNTA 함수로 재고 현황 파악하기(342 ~ 344p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-47.png)
+![6주차 실습 인증 1](images/week6/01.png)
 
 > **MAX, MIN, LARGE, SMALL 함수로 만족도 통계 구하기(345 ~ 347p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-48.png)
+![6주차 실습 인증 2](images/week6/02.png)
 
 
 ## 07-2. 논리 함수, 참조 함수, 집계 함수
 > **IF 함수로 성적 관리하기(348 ~ 350p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-49.png)
+![6주차 실습 인증 3](images/week6/03.png)
 
 > **VLOOKUP, IFERROR 함수로 재고 현황 관리하기(351 ~ 355p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-50.png)
+![6주차 실습 인증 4](images/week6/04.png)
 
 > **SUMIF, COUNTIF, AVERAGEIF 함수로 매출, 배송 현황 관리(355 ~ 365p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-51.png)
+![6주차 실습 인증 5](images/week6/05.png)
 
 
 ## 07-3. 엑셀의 활용도를 올려 줄 실무 보조 함수
 > **LEFT, RIGHT, MID 함수로 텍스트 가공하기(366 ~ 370p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-52.png)
+![6주차 실습 인증 6](images/week6/06.png)
 
 > **TRIM 함수 사용으로 보이지 않는 문자로 인한 오류 방지하기(370 ~ 373p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-53.png)
+![6주차 실습 인증 7](images/week6/07.png)
 
 > **TODAY, DATE, YEAR/MONTH/DATE 함수로 날짜 구하기(381 ~ 383p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-54.png)
+![6주차 실습 인증 8](images/week6/08.png)
 
 > **INDIRECT 함수로 여러 시트 실시간 참조하기(385 ~ 388p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-55.png)
+![6주차 실습 인증 9](images/week6/09.png)
 
 
 ## 07-4. 더 강력해진 기능의 엑셀 2021 이후 버전, M365 신규 함수
 > **최신 버전 엑셀에서 배열 사용하기(391 ~ 392p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-56.png)
+![6주차 실습 인증 10](images/week6/10.png)
 
 > **VLOOKUP보다 중요한 필수 신규 함수, FILTER(393 ~ 396p)를 진행 후 인증사진을 첨부해주세요.**
 <!-- 이 부분을 지우고 인증사진을 제출해주세요.-->
 
 > **이름만으로도 강력해 보이는 M365 신규 함수, XLOOKUP(396 ~ 398p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-57.png)
+![6주차 실습 인증 11](images/week6/11.png)
 
 > **다른 기능과 만나면 활용도가 배가 되는 UNIQUE, SORT 함수(399 ~ 402p)를 진행 후 인증사진을 첨부해주세요.**
-<![alt text](image-58.png)
+![6주차 실습 인증 12](images/week6/12.png)
 
 
 ## 07-5. 실무에서 발생하는 어려움을 해결하는 필수 함수 공식
 > **여러 조건을 비교해서 결과 출력하기, 다중 조건 IF 함수(403 ~ 407p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-59.png)
+![6주차 실습 인증 13](images/week6/13.png)
 
 > **단어의 포함 여부를 검색하는 ISNUMBER, SEARCH 함수 공식(407 ~ 411p)를 진행 후 인증사진을 첨부해주세요.**
 <!-- 이 부분을 지우고 인증사진을 제출해주세요.-->
 
 > **VLOOKUP 함수의 단점을 해결해 주는 INDEX/MATCH 함수 공식(412 ~ 415p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-60.png)
+![6주차 실습 인증 14](images/week6/14.png)
 
 > **여러 조건을 만족하는 결과 겁색하기, VLOOKUP 다중 조건 공식(415 ~ 417p)를 진행 후 인증사진을 첨부해주세요.**
-![alt text](image-61.png)
+![6주차 실습 인증 15](images/week6/15.png)
 
 
 ---
